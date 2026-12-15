@@ -39,6 +39,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 			includeGroup "vazkii.patchouli"
 		}
@@ -127,11 +128,11 @@ dependencies {
 	forge "net.minecraftforge:forge:1.18.2-40.3.12"
 
 	// Dependencies
-	modImplementation "thelm.packagedauto:PackagedAuto-1.18.2:3.1.18.67"
+	modImplementation "thelm.packagedauto:PackagedAuto-1.18.2:3.1.18.68"
 	modImplementation "codechicken:CodeChickenLib:1.18.2-4.1.4.488:universal"
 	modImplementation "com.brandon3055.brandonscore:BrandonsCore:1.18.2-3.1.10.283:universal"
 	modImplementation "com.brandon3055.draconicevolution:Draconic-Evolution:1.18.2-3.0.31.531:universal"
-	modImplementation("mezz.jei:jei-1.18.2-forge:10.2.1.1009") {transitive = false}
+	modImplementation("mezz.jei:jei-1.18.2-forge:10.81.0.1029") {transitive = false}
 	modImplementation "appeng:appliedenergistics2-forge:11.7.6"
 	modImplementation "vazkii.patchouli:Patchouli:1.18.2-71.1"
 
