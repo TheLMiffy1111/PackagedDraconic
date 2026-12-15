@@ -29,6 +29,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 			includeGroup "vazkii.patchouli"
 		}
@@ -127,7 +128,7 @@ dependencies {
 	legacyForge "net.minecraftforge:forge:1.12.2-14.23.5.2864"
 
 	// Dependencies
-	modImplementation "thelm.packagedauto:PackagedAuto-1.12.2:1.0.24.73"
+	modImplementation "thelm.packagedauto:PackagedAuto-1.12.2:1.0.24.74"
 	modImplementation "codechicken:CodeChickenLib:1.12.2-3.2.3.358:universal"
 	modImplementation "curse.maven:redstone-flux-270789:2920436"
 	modImplementation "com.brandon3055.brandonscore:BrandonsCore:1.12.2-2.4.20.162:universal"
